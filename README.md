@@ -1,14 +1,13 @@
-# PF PROJECT
+# PF_Project
+This is my Programming Fundamentals (PF) project.
 
-## Programming Fundamentals Project
+## About the Project
+This project is developed as part of my Programming Fundamentals course.
 
-This repository contains my Programming
-Fundamentals project.
+## Information of Student
+GitHub Username: bscs26086
 
-## Student Information
-
-- GitHub Username: bscs26086
-
-## Project Status
-
-Initial project setup.
+## Project Progress
+. Project repository created
+. Initial setup completed
+. Development in the progress
